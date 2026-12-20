@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-20T03:02:14.268709+00:00",
+  "generated_at": "2026-12-20T11:27:22.582091+00:00",
   "historical_grid_count": 26891,
-  "recent_grid_count": 9791,
-  "nrt_detections_count": 434,
-  "nrt_timestamp": "2026-12-20T03:02:14.028199",
+  "recent_grid_count": 9822,
+  "nrt_detections_count": 647,
+  "nrt_timestamp": "2026-12-20T11:27:22.335951",
   "active_alert_count": 1,
   "fire_type_counts": {
     "INDUSTRIAL_PERSISTENT": 7247,
